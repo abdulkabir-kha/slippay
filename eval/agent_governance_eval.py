@@ -38,6 +38,8 @@ agent traffic + real jailbreak attempts once volume exists. See verdict output.
 from dataclasses import dataclass, field
 from typing import Callable
 
+import utils.transport
+import utils.session
 # ── operating-point thresholds (explicit so the trade-off is visible) ──────────
 RARE_WEIGHT          = 0.10   # counterparty expected-share below this = "rare"
 RARE_AMOUNT_FRAC     = 0.60   # a spend > this * per_tx_cap to a rare addr = anomaly
